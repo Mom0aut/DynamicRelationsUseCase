@@ -14,7 +14,6 @@ java {
 }
 
 repositories {
-    mavenLocal()
     mavenCentral()
 }
 
@@ -24,8 +23,8 @@ dependencies {
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 
-    implementation 'io.github.Mom0aut:dynamic-relations:1.0.4'
-    annotationProcessor 'io.github.Mom0aut:dynamic-relations:1.0.4'
+    implementation 'io.github.mom0aut:dynamic-relations:1.0.5'
+    annotationProcessor 'io.github.mom0aut:dynamic-relations:1.0.5'
 
     compileOnly 'org.projectlombok:lombok'
     annotationProcessor 'org.projectlombok:lombok'
