@@ -24,9 +24,6 @@ dependencies {
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 
-//    implementation 'io.github.Mom0aut:dynamic-relations:1.0.5-SNAPSHOT'
-//    annotationProcessor 'io.github.Mom0aut:dynamic-relations:1.0.5-SNAPSHOT'
-
     implementation 'io.github.Mom0aut:dynamic-relations:1.0.4'
     annotationProcessor 'io.github.Mom0aut:dynamic-relations:1.0.4'
 
